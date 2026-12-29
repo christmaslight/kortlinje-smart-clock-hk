@@ -1,0 +1,34 @@
+PASS: all 1440 times fit; even/odd/even-second colon changes exactly 8 pixels, stable digits/AM/PM; old/new peak clock pixels 75/148
+PASS: all nine distinct 11x9 weather icons, correct lightning selection, temperature separation.
+Wave peak 42 of 378 pixels
+Stars peak 20 of 378 pixels
+Rain peak 26 of 378 pixels
+Scanner peak 19 of 378 pixels
+Checkerboard peak 84 of 378 pixels
+Weather animation Sun peak 20 of 378 pixels
+Weather animation Partly cloudy peak 43 of 378 pixels
+Weather animation Clouds peak 46 of 378 pixels
+Weather animation Light rain peak 45 of 378 pixels
+Weather animation Heavy rain peak 54 of 378 pixels
+Weather animation Thunder peak 49 of 378 pixels
+Weather animation Moon and stars peak 46 of 378 pixels
+Weather animation Fog peak 76 of 378 pixels
+Weather animation Wind peak 62 of 378 pixels
+PASS: user moon bitmap and four reviewed stars match every day/night animation pixel across 120 frames.
+Night Wave peak 42 of 378 pixels
+Night Stars peak 20 of 378 pixels
+Night Moon and stars peak 46 of 378 pixels
+Night Drifting clouds peak 46 of 378 pixels
+PASS: night 240s clock/24s animation rollover, 5 FPS, four calm scenes, nonrepeating night shuffle.
+PASS: 100 bags of exact 50/50 weather mix, runtime fresh thunder selection, unknown/stale/unavailable fallbacks.
+PASS: exact three feeds, nine-entry cache, first arrival per route, 45X rendering, unavailable 45X with other arrivals, WAIT/NO BUS/BUS --.
+PASS: weather and abstract animations follow normal and temporary brightness.
+PASS: 12s migration and persistence, real four-tab HTML and legacy control page, 12s weather preview/hold expiry.
+PASS: night clock blink, exact night frame selection and level, persistent Zz, commute/day transition, manual Night/expiry, power toggle, daytime bags unaffected.
+PASS: brightness migration, exact 23:00/01:00/07:00 boundaries, manual Night, shifted night windows, night animation and validated persisted settings.
+PASS: route validation, duplicate rejection, NVS save and reboot, active feed counts, healthy empty/unavailable logic, corrupt-config fallback and actual Schedule form.
+PASS: unchanged frames skipped, 250 ms keepalive, changed U2/brightness sent immediately, continuous fallback and diagnostic cache invalidation.
+PASS: OTA unauthorized/cross-origin body ignored; incomplete transaction rejected; complete authenticated mock accepted.
+PASS: blank public installation, per-device persisted codes, protected dashboard and cross-origin rejection.
+PASS: basic public display diagnostics at minimum brightness, automatic exit and legacy raw action rejection.
+PASS: map self-test, 12-hour conversion, rollover, 100 shuffled bags, pattern movement/density, runtime rotation, weather, indicators, commute/night priority, overrides, expiry, brightness, blanking, settings, diagnostic exit.

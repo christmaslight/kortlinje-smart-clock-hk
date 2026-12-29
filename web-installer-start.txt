@@ -1,0 +1,28 @@
+KORTLINJE Smart Clock | USB installer | v1.0.0-rc.1
+San Ngan Photography
+
+Open this folder in Terminal, then run:
+  python3 -m http.server 8000 --bind 127.0.0.1
+Use desktop Chrome or Edge: http://localhost:8000
+Do not open index.html as a local file.
+
+只需喺 Terminal 進入呢個資料夾，執行以上指令，
+然後用電腦版 Chrome 或 Edge 開啟以上網址。
+唔好直接雙擊 index.html。
+
+First installation only; fully erases the selected ESP32.
+只供全新安裝，會清除 ESP32 所有原有設定。
+
+Use ESP32-S3 16 MB flash, 8 MB OPI PSRAM only.
+Disconnect IKEA adapter, batteries and clock-side wiring first.
+Only connect the ESP32 USB-to-UART port to your computer.
+
+Public review candidate. Not yet physically tested.
+公開測試候選版，尚未完成實機驗證。
+
+Experimental DIY modification. Proceed at your own risk. Verify PCB, power and wiring safety; do not modify the mains adapter.
+Original physical buttons and beeper are not connected to the ESP32. No ESP32-controlled audible alarm or physical controls; the original alarm may still sound independently.
+實驗性 DIY 改裝，請自行承擔風險。原裝實體按鈕及蜂鳴器未接駁至 ESP32；新韌體冇聲響鬧鐘或實體控制，原裝鬧鐘仍可能獨立響起。
+
+Bus ETA: Citybus only, not KMB or other operators. Original indoor sensor is not integrated; sensor mode is mock data.
+巴士到站只支援城巴，未支援九巴等其他營辦商。原裝室內感溫感濕器未接駁，感測器模式係模擬數據。
