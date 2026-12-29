@@ -1,4 +1,6 @@
-# Browser installer and eventual GitHub Pages hosting
+# Browser installer and GitHub Pages hosting
+
+**[Open the hosted RC1 USB installer](https://christmaslight.github.io/kortlinje-smart-clock-hk/)** from desktop Chrome or Edge. The hosted installer uses the verified RC1 release image. The ZIP remains a local fallback.
 
 This candidate includes a static, bilingual installer using an unmodified, locally served ESP Web Tools 10.5.2 web distribution. No CDN is needed. It deliberately supports the desktop Web Serial path in Chrome/Edge, not arbitrary phones or browsers. USB first-flash only; the manifest erases all device data on new installation. It cannot detect the exact flash/PSRAM board variant. The separate setup page sends SHOW CODES at 115200 baud and displays the matching response in page memory only. No analytics or third-party scripts on the setup page.
 

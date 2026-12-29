@@ -49,7 +49,7 @@
 [一頁 A4 接線參考圖（可列印）](docs/kortlinje-wiring-reference.zh-HK.pdf) · [香港購物清單及淘寶搜尋詞](docs/SHOPPING.zh-HK.md)
 
 1. [硬件改裝步驟（實驗版）](docs/visual-hardware/README.zh-HK.md) 及 [硬件接線概要](docs/HARDWARE.zh-HK.md)
-2. [USB 安裝及首次設定](docs/INSTALL.zh-HK.md)
+2. [USB 安裝及首次設定](docs/INSTALL.zh-HK.md) · [網頁 USB 安裝器](https://christmaslight.github.io/kortlinje-smart-clock-hk/)（毋須 Arduino IDE）
 3. [時鐘、巴士及天氣設定](docs/CONFIGURATION.zh-HK.md)
 4. [新手排難指南（廣東話）](docs/TROUBLESHOOTING.zh-HK.md)
 5. [安全及私隱（英文）](docs/SECURITY.md)

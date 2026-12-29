@@ -47,7 +47,7 @@ Thanks to [VIPnytt](https://github.com/VIPnytt/Kortlinje) for sharing a previous
 
 1. [Step-by-step hardware guide (experimental)](docs/visual-hardware/README.md) and [electrical overview](docs/HARDWARE.md)
 2. [USB flashing and first setup](docs/INSTALL.md)
-3. [Browser USB installer](docs/WEB_INSTALLER.md) (no Arduino IDE required)
+3. [Open the browser USB installer](https://christmaslight.github.io/kortlinje-smart-clock-hk/) (no Arduino IDE required) · [Installer guide](docs/WEB_INSTALLER.md)
 4. [Configuration](docs/CONFIGURATION.md)
 5. [Beginner troubleshooting (Cantonese)](docs/TROUBLESHOOTING.zh-HK.md)
 6. [Security and privacy](docs/SECURITY.md)
