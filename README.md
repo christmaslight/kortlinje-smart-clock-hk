@@ -55,6 +55,8 @@ Thanks to [VIPnytt](https://github.com/VIPnytt/Kortlinje) for sharing a previous
 
 Supported target: ESP32-S3 development board with 16 MB flash, 8 MB OPI PSRAM; two 74AHCT125 level shifters; prototype KORTLINJE hardware with three VK1640 LED drivers. PCB revisions and other board variants are not verified. A soldered hardware retrofit is necessary.
 
+Download the experimental [release files](https://github.com/christmaslight/kortlinje-smart-clock-hk/releases/tag/v1.0.0-rc.1). The first-flash image and separate OTA image are not interchangeable. The browser installer ZIP includes a local-server fallback.
+
 ## Build
 Install Arduino CLI and ESP32 Arduino core 3.3.12, then run:
 
@@ -73,8 +75,8 @@ Neither feature is implemented in RC1, and neither requires builders to make add
 
 ## Credits
 - Project and firmware integration: San Ngan Photography.
-- Reverse-engineering references: VIPnytt/Kortlinje wiki (https://github.com/VIPnytt/Kortlinje/wiki) and RevSpace KORTLINJE discussion (https://forum.revspace.nl/t/ikea-kortlinje-klok-hacken/1129). Review upstream rights and provenance before publishing.
+- Reverse-engineering references: VIPnytt/Kortlinje wiki (https://github.com/VIPnytt/Kortlinje/wiki) and RevSpace KORTLINJE discussion (https://forum.revspace.nl/t/ikea-kortlinje-klok-hacken/1129). See the upstream MIT licence and attribution in THIRD_PARTY_NOTICES.md.
 - Data: Citybus Limited and the Hong Kong SAR Government via DATA.GOV.HK; Hong Kong Observatory (HKSAR Government); Open-Meteo (regional forecast, CC BY 4.0 data). The free Open-Meteo API is for non-commercial use. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - IKEA and KORTLINJE are referenced solely to identify compatible hardware. Independent community project, not endorsed by IKEA.
 
-**Release status:** Experimental pre-release only; this is not a stable or independently verified retrofit. No active tester recruitment. Voluntary, anonymised reports are welcome via GitHub Issues when the repository is public. Stable status requires independent hardware and acceptance-test evidence. Original contributions are licensed under MIT. Third-party rights and notices remain subject to provenance review; see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The public build is experimental, not independently hardware-tested. No obligation to participate in testing.
+**Release status:** Experimental pre-release only; this is not a stable or independently verified retrofit. No active tester recruitment. Voluntary, anonymised reports are welcome via GitHub Issues when the repository is public. Stable status requires independent hardware and acceptance-test evidence. Original contributions are licensed under MIT. Third-party components retain their own terms; see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The public build is experimental, not independently hardware-tested. No obligation to participate in testing.

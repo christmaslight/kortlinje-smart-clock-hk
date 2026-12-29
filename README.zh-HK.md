@@ -44,6 +44,8 @@
 **呢個版本未支援嘅功能：** 原裝實體按鈕同蜂鳴器（beeper／buzzer）並無接駁到 ESP32，亦唔受新韌體控制，暫時冇 ESP32 控制嘅聲響鬧鐘、貪睡掣或者實體模式切換；請用本地網頁控制。原控制器同蜂鳴器可能仍然相連，所以原裝鬧鐘或開機聲有機會獨立響起。原裝室內感溫感濕器亦未整合，診斷頁嘅模擬感測器唔係真實讀數。
 
 ## 由邊度開始？
+
+[下載 RC1 預編譯韌體及安裝工具](https://github.com/christmaslight/kortlinje-smart-clock-hk/releases/tag/v1.0.0-rc.1)。首次安裝請使用 first-flash；OTA 檔案只供已安裝相容韌體嘅裝置使用。先閱讀硬件及安裝指南。
 [一頁 A4 接線參考圖（可列印）](docs/kortlinje-wiring-reference.zh-HK.pdf) · [香港購物清單及淘寶搜尋詞](docs/SHOPPING.zh-HK.md)
 
 1. [硬件改裝步驟（實驗版）](docs/visual-hardware/README.zh-HK.md) 及 [硬件接線概要](docs/HARDWARE.zh-HK.md)
@@ -55,7 +57,7 @@
 
 **支援硬件：** ESP32-S3 開發板（16 MB Flash、8 MB OPI PSRAM）、兩粒 74AHCT125、採用三粒 VK1640 驅動晶片嘅 KORTLINJE 電路板。其他規格未確認。呢個計劃需要實體焊接改裝，唔係單靠刷韌體就可以改裝原裝時鐘。
 
-源碼及工具只係實驗性候選版，唔會主動招募測試者。項目公開後，願意自行承擔風險嘅改裝者可以喺 GitHub Issues 分享匿名化經驗；未有獨立硬件同驗收證據之前唔會標示為穩定版。未經確認唔好直接跟焊盤位置落手，亦唔好用其他人嘅時鐘完整 Flash 備份。原創部分採用 MIT 授權；第三方材料另按其授權，發佈前需完成來源及授權審核。見 [LICENSE](LICENSE)、[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。資料來源：城巴有限公司及香港特別行政區政府（DATA.GOV.HK）、香港天文台、Open-Meteo（區域降雨預測；數據 CC BY 4.0，免費 API 只供非商業用途）。詳見 [第三方聲明](THIRD_PARTY_NOTICES.md)。本項目與 IKEA 無關。
+源碼及工具只係實驗性候選版，唔會主動招募測試者。項目公開後，願意自行承擔風險嘅改裝者可以喺 GitHub Issues 分享匿名化經驗；未有獨立硬件同驗收證據之前唔會標示為穩定版。未經確認唔好直接跟焊盤位置落手，亦唔好用其他人嘅時鐘完整 Flash 備份。原創部分採用 MIT 授權；第三方材料另按其授權，第三方授權及來源見附帶聲明。見 [LICENSE](LICENSE)、[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。資料來源：城巴有限公司及香港特別行政區政府（DATA.GOV.HK）、香港天文台、Open-Meteo（區域降雨預測；數據 CC BY 4.0，免費 API 只供非商業用途）。詳見 [第三方聲明](THIRD_PARTY_NOTICES.md)。本項目與 IKEA 無關。
 
 ## 日後可能加入（未有時間表）
 

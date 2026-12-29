@@ -897,6 +897,7 @@ static void addJsonString(cJSON *o,const char *k,const char *v) {
 static void handleLiveJson() {
   cJSON *root=cJSON_CreateObject();
   addJsonString(root,"firmware",FIRMWARE_VERSION);
+  addJsonString(root,"data_sources","Citybus Limited, HKSAR Government (DATA.GOV.HK), Hong Kong Observatory; rain probability derived from Open-Meteo.com (CC BY 4.0, free API non-commercial)");
   addJsonString(root,"configured_mode",modeName(v13Config.mode));
   addJsonString(root,"active_screen",screenName(v13Runtime.screen));
   addJsonString(root,"reason",reasonName(v13Runtime.reason));
@@ -1073,6 +1074,7 @@ static void dashboardHome(String &p) {
   p+="<p class='muted'>Display snapshot &middot; ";
   p+=modeName(v14Remote.effective(v13Config.mode,millis()));
   p+=" &middot; Level "; p+=String(v13Runtime.effectiveBrightness); p+="</p>";
+  p+=apiAttribution();
   if(staticDiagActive || rawDiagTarget!=0) {
     p+="<p class='warning'>Raw diagnostic active; preview may differ from the physical display.</p><form method='POST' action='/resume-live'><button>Resume live</button></form>";
   }
@@ -1170,7 +1172,7 @@ static void renderDashboard() {
     case 3: dashboardTools(p); break;
     default: dashboardHome(p); break;
   }
-  p+="<div class='footer'>Firmware v";p+=FIRMWARE_VERSION;p+=" &middot; San Ngan Photography</div></body></html>";
+  p+="<div class='footer'>Firmware v";p+=FIRMWARE_VERSION;p+=" &middot; San Ngan Photography<br>Arduino-ESP32 contributors (LGPL-2.1-or-later) &middot; <a href='https://github.com/christmaslight/kortlinje-smart-clock-hk/blob/main/THIRD_PARTY_NOTICES.md'>Third-party licences &amp; source</a></div></body></html>";
   server.send(200,"text/html",p);
 }
 static void handleSaveBusRoutes() {
@@ -1266,6 +1268,7 @@ static void handleLivePage() {
   String p="<!doctype html><html><head><meta name='viewport' content='width=device-width,initial-scale=1'>";
   p+="<title>Clock live</title>"+commonStyle()+"</head><body><h1>Clock live</h1>";
   p+="<p><a href='/'>Home</a> | <a href='/?page=settings'>Settings</a> | <a href='/preview/bus'>Bus preview</a> | <a href='/preview/weather'>Weather preview</a></p>";
+  p+=apiAttribution();
   p+="<pre id='data'>Loading...</pre><script>async function tick(){try{const r=await fetch('/live.json');document.getElementById('data').textContent=JSON.stringify(await r.json(),null,2)}catch(e){document.getElementById('data').textContent=String(e)}}tick();setInterval(tick,2000)</script></body></html>";
   server.send(200,"text/html",p);
 }
@@ -1281,7 +1284,7 @@ static void handleActualPreview(bool bus) {
   String p="<!doctype html><html><head><meta name='viewport' content='width=device-width,initial-scale=1'>";
   p+="<title>Actual framebuffer</title>"+commonStyle()+"</head><body><h1>";
   p+=bus?"Bus":"Weather"; p+=" framebuffer</h1><p><a href='/?page=tools'>Tools</a> | <a href='/live'>Live</a></p>";
-  appendMatrixPreview(p); p+="</body></html>";
+  appendMatrixPreview(p); p+=apiAttribution(); p+="</body></html>";
   memcpy(logicalGrid,oldGrid,sizeof(oldGrid)); memcpy(symbolState,oldSymbols,sizeof(oldSymbols));
   memcpy(frameU1,oldU1,16); memcpy(frameU2,oldU2,16); memcpy(frameU4,oldU4,16);
   activeSource=oldSource;

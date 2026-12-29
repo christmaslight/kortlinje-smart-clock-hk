@@ -1,0 +1,34 @@
+# Source paths from DWARF compilation units/symbols in vendor bootloader_dio_80m.elf. This is evidence, not an exhaustive component SBOM.
+# ELF SHA-256 d4c7788d72422224ea4b66b119b3d36bd20e33aa82e13eb826e75666c99ffbcd
+components/bootloader/subproject/main/bootloader_start.c
+components/bootloader_support/bootloader_flash/src/bootloader_flash.c
+components/bootloader_support/bootloader_flash/src/bootloader_flash_config_esp32s3.c
+components/bootloader_support/src/bootloader_clock_init.c
+components/bootloader_support/src/bootloader_common_loader.c
+components/bootloader_support/src/bootloader_console.c
+components/bootloader_support/src/bootloader_console_loader.c
+components/bootloader_support/src/bootloader_init.c
+components/bootloader_support/src/bootloader_mem.c
+components/bootloader_support/src/bootloader_panic.c
+components/bootloader_support/src/bootloader_random.c
+components/bootloader_support/src/bootloader_random_esp32s3.c
+components/bootloader_support/src/bootloader_sha.c
+components/bootloader_support/src/bootloader_utility.c
+components/bootloader_support/src/esp32s3/bootloader_esp32s3.c
+components/bootloader_support/src/esp32s3/bootloader_soc.c
+components/bootloader_support/src/esp_image_format.c
+components/bootloader_support/src/flash_encrypt.c
+components/bootloader_support/src/flash_partitions.c
+components/esp_bootloader_format/esp_bootloader_desc.c
+components/esp_hw_support/port/esp32s3/cpu_region_protect.c
+components/esp_hw_support/port/esp32s3/rtc_clk.c
+components/esp_hw_support/port/esp32s3/rtc_clk_init.c
+components/esp_hw_support/port/esp32s3/rtc_init.c
+components/esp_hw_support/port/esp32s3/rtc_time.c
+components/esp_rom/patches/esp_rom_sys.c
+components/hal/cache_hal.c
+components/hal/efuse_hal.c
+components/hal/esp32s3/efuse_hal.c
+components/hal/mmu_hal.c
+components/hal/mpu_hal.c
+components/log/src/noos/log_timestamp.c

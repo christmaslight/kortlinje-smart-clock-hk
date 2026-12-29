@@ -1,0 +1,625 @@
+# SPDX statements observed in headers from the exact installed SDK; original source may have additional notices.
+
+[app_update]
+SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[bootloader_support]
+SPDX-FileCopyrightText: 2010-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2010-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[bt]
+SPDX-FileCopyrightText: 1997-2015 Wind River Systems, Inc.
+SPDX-FileCopyrightText: 2010-2014,2017 Wind River Systems, Inc.
+SPDX-FileCopyrightText: 2011-2014 Wind River Systems, Inc.
+SPDX-FileCopyrightText: 2013-2015 Wind River Systems, Inc.
+SPDX-FileCopyrightText: 2015 Intel Corporation
+SPDX-FileCopyrightText: 2015 Wind River Systems, Inc.
+SPDX-FileCopyrightText: 2015-2016 Intel Corporation
+SPDX-FileCopyrightText: 2015-2016 Intel Corporation.
+SPDX-FileCopyrightText: 2015-2017 Intel Corporation
+SPDX-FileCopyrightText: 2015-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2022 The Apache Software Foundation (ASF)
+SPDX-FileCopyrightText: 2015-2023 The Apache Software Foundation (ASF)
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2016 Intel Corporation
+SPDX-FileCopyrightText: 2016 Wind River Systems, Inc.
+SPDX-FileCopyrightText: 2017 Intel Corporation
+SPDX-FileCopyrightText: 2017 Linaro Limited
+SPDX-FileCopyrightText: 2017 Nordic Semiconductor ASA
+SPDX-FileCopyrightText: 2017 Oticon A/S
+SPDX-FileCopyrightText: 2017-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018 Intel Corporation
+SPDX-FileCopyrightText: 2018 Vikrant More
+SPDX-FileCopyrightText: 2020 Nordic Semiconductor ASA
+SPDX-FileCopyrightText: 2020-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021 Nordic Semiconductor ASA
+SPDX-FileCopyrightText: 2021-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023 Nordic Semiconductor ASA
+SPDX-FileCopyrightText: 2023-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2025-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: Unlicense OR CC0-1.0
+
+[efuse]
+SPDX-FileCopyrightText: 2017-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp-tls]
+SPDX-FileCopyrightText: 2017-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-22 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_app_format]
+SPDX-FileCopyrightText: 2022-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_bootloader_format]
+SPDX-FileCopyrightText: 2022-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_coex]
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_common]
+SPDX-FileCopyrightText: 2010-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2016-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2026 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_driver_gpio]
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_driver_rmt]
+SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_driver_spi]
+SPDX-FileCopyrightText: 2010-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2010-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2010-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_driver_tsens]
+SPDX-FileCopyrightText: 2022-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_driver_uart]
+SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2025-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_driver_usb_serial_jtag]
+SPDX-FileCopyrightText: 2021-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_eth]
+SPDX-FileCopyrightText: 2019-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_event]
+SPDX-FileCopyrightText: 2018-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_http_client]
+SPDX-FileCopyrightText: 2015-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_https_ota]
+SPDX-FileCopyrightText: 2017-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_hw_support]
+SPDX-FileCopyrightText: 2010-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2010-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2016-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2025 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_mm]
+SPDX-FileCopyrightText: 2019-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_netif]
+SPDX-FileCopyrightText: 2015-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_partition]
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_phy]
+SPDX-FileCopyrightText: 2015-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2016-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2025 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_pm]
+SPDX-FileCopyrightText: 2016-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2016-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2016-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2016-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_psram]
+SPDX-FileCopyrightText: 2015-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2026 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_ringbuf]
+SPDX-FileCopyrightText: 2023-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_rom]
+SPDX-FileCopyrightText: 2003-2005, Jouni Malinen <j@w1.fi>
+SPDX-FileCopyrightText: 2006 Bertrik Sikken (bertrik@sikken.nl)
+SPDX-FileCopyrightText: 2010-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2010-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2010-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2010-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2010-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015, 2016 Intel Corporation.
+SPDX-FileCopyrightText: 2015,2016 Intel Corporation
+SPDX-FileCopyrightText: 2015-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2016 Intel Corporation
+SPDX-FileCopyrightText: 2017 PHYTEC Messtechnik GmbH
+SPDX-FileCopyrightText: 2018-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2025 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: BSD-3-Clause
+
+[esp_security]
+SPDX-FileCopyrightText: 2023-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2025 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_system]
+SPDX-FileCopyrightText: 2015-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2025 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_timer]
+SPDX-FileCopyrightText: 2017-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_vfs_console]
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[esp_wifi]
+SPDX-FileCopyrightText: 2010-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[espcoredump]
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[espressif__esp_diagnostics]
+SPDX-FileCopyrightText: 2021-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[espressif__mdns]
+SPDX-FileCopyrightText: 2015-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[espressif__network_provisioning]
+SPDX-FileCopyrightText: 2018-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[freertos]
+SPDX-FileCopyrightText: 2015-2019 Cadence Design Systems, Inc
+SPDX-FileCopyrightText: 2015-2019 Cadence Design Systems, Inc.
+SPDX-FileCopyrightText: 2015-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021 Amazon.com, Inc. or its affiliates
+SPDX-FileCopyrightText: 2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: MIT
+
+[hal]
+SPDX-FileCopyrightText: 2010-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2010-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2010-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2010-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2025-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[heap]
+SPDX-FileCopyrightText: 2006-2016 Matthew Conte
+SPDX-FileCopyrightText: 2010-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2010-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024 Matthew Conte
+SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: BSD-3-Clause
+
+[log]
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2025 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[lwip]
+SPDX-FileCopyrightText: 2001 Swedish Institute of Computer Science
+SPDX-FileCopyrightText: 2001-2003 Swedish Institute of Computer Science
+SPDX-FileCopyrightText: 2001-2004 Swedish Institute of Computer Science
+SPDX-FileCopyrightText: 2015-2016 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020 Francesco Giancane <francesco.giancane@accenture.com>
+SPDX-FileCopyrightText: 2020-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: BSD-3-Clause
+
+[mbedtls]
+SPDX-FileCopyrightText: 2015-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: The Mbed TLS Contributors
+SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: Apache-2.0 OR GPL-2.0-or-later
+
+[newlib]
+SPDX-FileCopyrightText: 2002 Thomas Moestl <tmm@FreeBSD.org>
+SPDX-FileCopyrightText: 2015-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020 Francesco Giancane <francesco.giancane@accenture.com>
+SPDX-FileCopyrightText: 2020-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2025-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: BSD-2-Clause-FreeBSD AND Apache-2.0
+
+[nvs_flash]
+SPDX-FileCopyrightText: 2015-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[nvs_sec_provider]
+SPDX-FileCopyrightText: 2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2025 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[protocomm]
+SPDX-FileCopyrightText: 2018-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[pthread]
+SPDX-FileCopyrightText: 2018-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[soc]
+SPDX-FileCopyrightText: 2010-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2010-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2017-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2018-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2026 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2025 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[spi_flash]
+SPDX-FileCopyrightText: 2015-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2025 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[tcp_transport]
+SPDX-FileCopyrightText: 2015-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[vfs]
+SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2024 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[wpa_supplicant]
+SPDX-FileCopyrightText: 2019-2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2019-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2024 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2020-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021-2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+
+[xtensa]
+SPDX-FileCopyrightText: 2015-2019 Cadence Design Systems, Inc.
+SPDX-FileCopyrightText: 2017, Intel Corporation
+SPDX-FileCopyrightText: 2020-2025 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2021 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2022 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2023 Espressif Systems (Shanghai) CO LTD
+SPDX-FileCopyrightText: 2026 Espressif Systems (Shanghai) CO LTD
+SPDX-License-Identifier: Apache-2.0
+SPDX-License-Identifier: MIT

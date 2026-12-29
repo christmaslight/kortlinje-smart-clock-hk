@@ -3367,13 +3367,21 @@ String previewModeName() {
   return "UNKNOWN";
 }
 
+static const char* apiAttribution() {
+  return "<p class='muted'>Data: Citybus Limited and HKSAR Government via <a href='https://data.gov.hk/'>DATA.GOV.HK</a>; "
+         "<a href='https://www.hko.gov.hk/'>Hong Kong Observatory</a> (HKSAR Government); "
+         "rain probability derived from <a href='https://open-meteo.com/'>Open-Meteo.com</a> "
+         "(<a href='https://creativecommons.org/licenses/by/4.0/'>CC BY 4.0</a>; free API for non-commercial use). "
+         "Data ownership remains with providers.</p>";
+}
+
 void handlePreviewPage() {
   previewLive=true;
   if(previewMode==PREVIEW_WEATHER_ANIMATION)previewAnimationStarted=millis();
   renderCurrentPreview();
   String page="<!doctype html><meta name='viewport' content='width=device-width,initial-scale=1'><title>Screen preview</title>";
   page+=commonStyle();page+="<h1>Screen preview</h1><p><a href='/?page=tools'>Tools</a></p><div class='card'>";
-  page+=previewModeName();appendMatrixPreview(page);page+="</div><form method='POST' action='/preview-action'>";
+  page+=previewModeName();appendMatrixPreview(page);page+=apiAttribution();page+="</div><form method='POST' action='/preview-action'>";
   page+="<button name='action' value='clock'>Clock</button><button name='action' value='bus'>Bus</button><button name='action' value='weather'>Weather</button></form>";
   page+="<form method='POST' action='/preview-action'><label>Weather icon / animation</label><select name='icon'>";
   const char *names[]={"Sun","Partly cloudy","Clouds","Light rain","Heavy rain","Thunder","Moon","Fog","Wind"};

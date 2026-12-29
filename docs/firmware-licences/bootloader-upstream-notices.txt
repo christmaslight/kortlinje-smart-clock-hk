@@ -1,0 +1,130 @@
+# Exact upstream ESP-IDF b774170ff46 file header evidence (32 DWARF source paths).
+
+components/bootloader/subproject/main/bootloader_start.c  git-blob 147c3825654a6d399b2e026132cc81630eecdffd
+ * SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/bootloader_support/bootloader_flash/src/bootloader_flash.c  git-blob b21b9d4f04d2299c005cd75be4861032953c91ac
+ * SPDX-FileCopyrightText: 2015-2026 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/bootloader_support/bootloader_flash/src/bootloader_flash_config_esp32s3.c  git-blob 489f2e76907cea79ce15f563ca502f66b8a7cad5
+ * SPDX-FileCopyrightText: 2020-2024 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/bootloader_support/src/bootloader_clock_init.c  git-blob ecabcec073fbf55a97213b886ef18028a2e42807
+ * SPDX-FileCopyrightText: 2017-2024 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/bootloader_support/src/bootloader_common_loader.c  git-blob 058037df548372e2e71a3c49c3ac39a4356aa565
+ * SPDX-FileCopyrightText: 2020-2026 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/bootloader_support/src/bootloader_console.c  git-blob e5769d71201331444c0680495e28a887a34b5652
+ * SPDX-FileCopyrightText: 2020-2025 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/bootloader_support/src/bootloader_console_loader.c  git-blob 5235bb32a9be504383181cea6dcdb44aa13c9ef5
+ * SPDX-FileCopyrightText: 2020-2021 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/bootloader_support/src/bootloader_init.c  git-blob 0e8dcd7621a40527e40b4109ac99a76105bad028
+ * SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/bootloader_support/src/bootloader_mem.c  git-blob 6ae07f70e697615cfe2f9a8f548cfb3e0d2e50d0
+ * SPDX-FileCopyrightText: 2020-2025 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/bootloader_support/src/bootloader_panic.c  git-blob aac9e726386f0c71de7b4ba9fbe8b2b626d8aa2d
+ * SPDX-FileCopyrightText: 2020-2021 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/bootloader_support/src/bootloader_random.c  git-blob abab981e446210709fed478b2551d48207a33af6
+ * SPDX-FileCopyrightText: 2010-2023 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/bootloader_support/src/bootloader_random_esp32s3.c  git-blob 65eafa46eda7f109a7549cf4bda46247735000b6
+ * SPDX-FileCopyrightText: 2020-2021 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/bootloader_support/src/bootloader_sha.c  git-blob e4b553a5b7d9c0d60d47e77ffe562895534a6c75
+ * SPDX-FileCopyrightText: 2025 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/bootloader_support/src/bootloader_utility.c  git-blob 1fae580e6572f1d739a332cd77b9da54ee8951da
+ * SPDX-FileCopyrightText: 2018-2025 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/bootloader_support/src/esp32s3/bootloader_esp32s3.c  git-blob 56f1dda2bb3f6a729ed055a0303451961b0d89ef
+ * SPDX-FileCopyrightText: 2020-2024 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/bootloader_support/src/esp32s3/bootloader_soc.c  git-blob cf986cb31d99252f277ec04bb32e8d66fab6f552
+ * SPDX-FileCopyrightText: 2019-2024 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/bootloader_support/src/esp_image_format.c  git-blob 0095281b2e08b59d77a1aff921394b71595d716c
+ * SPDX-FileCopyrightText: 2015-2026 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/bootloader_support/src/flash_encrypt.c  git-blob 4c0cbdfb08bb321dd383d97d0a6800227890e6c0
+ * SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/bootloader_support/src/flash_partitions.c  git-blob 8d0abd039d81b8afc5ae9b795c3e8f9a3aeefeb0
+ * SPDX-FileCopyrightText: 2015-2024 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/esp_bootloader_format/esp_bootloader_desc.c  git-blob 6c4c3caa94e61a411dc359c43c7dac316052d5cc
+ * SPDX-FileCopyrightText: 2022-2024 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/esp_hw_support/port/esp32s3/cpu_region_protect.c  git-blob 809031b194fcdfc0d41b72ea443d13926fddfac5
+ * SPDX-FileCopyrightText: 2023 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/esp_hw_support/port/esp32s3/rtc_clk.c  git-blob b44133da3c103b02dacf632a879f34202f2d0a50
+ * SPDX-FileCopyrightText: 2015-2026 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/esp_hw_support/port/esp32s3/rtc_clk_init.c  git-blob 852c4ede492420090b4211b8f0611b3e62d3ed52
+ * SPDX-FileCopyrightText: 2015-2022 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/esp_hw_support/port/esp32s3/rtc_init.c  git-blob bbdf99ee89556bf83ab0c375b92b582460f646e0
+ * SPDX-FileCopyrightText: 2015-2022 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/esp_hw_support/port/esp32s3/rtc_time.c  git-blob 4b78096c5c6fc3878feb5c3f27de2c2c90b564cf
+ * SPDX-FileCopyrightText: 2015-2025 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/esp_rom/patches/esp_rom_sys.c  git-blob 1e90505ac1c0acd5883836515f4cc62c9fefc42b
+ * SPDX-FileCopyrightText: 2010-2026 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/hal/cache_hal.c  git-blob 00d2a81fd1396905510ce86652c00375705235c4
+ * SPDX-FileCopyrightText: 2021-2025 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/hal/efuse_hal.c  git-blob e2f93416c03488663fa057644a1ac7744f6e53f5
+ * SPDX-FileCopyrightText: 2021-2025 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/hal/esp32s3/efuse_hal.c  git-blob fb111942510ab28add8905cc94e00fc6fcc6efbb
+ * SPDX-FileCopyrightText: 2021-2023 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/hal/mmu_hal.c  git-blob e102c7759b3715fa9cc7b9a06a7bad5ad8e70e94
+ * SPDX-FileCopyrightText: 2021-2026 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/hal/mpu_hal.c  git-blob c03fe80b119ae67da836974ed80d78abaac0f9f8
+ * SPDX-FileCopyrightText: 2020-2023 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+
+components/log/src/noos/log_timestamp.c  git-blob 4f1f88e352af0549f630d1f444c5e6799114a49c
+ * SPDX-FileCopyrightText: 2019-2024 Espressif Systems (Shanghai) CO LTD
+ * SPDX-License-Identifier: Apache-2.0
+

@@ -29,6 +29,10 @@ with tempfile.TemporaryDirectory(dir=root) as tmp:
     (firmware/'SHA256SUMS.txt').write_text(f'{actual}  {name}\n')
     shutil.copyfile(root/'LICENSE', stage/'LICENSE')
     shutil.copyfile(root/'THIRD_PARTY_NOTICES.md',stage/'THIRD_PARTY_NOTICES.md')
+    shutil.copytree(root/'docs/firmware-licences',stage/'docs/firmware-licences')
+    shutil.copyfile(root/'docs/BINARY_PROVENANCE.md',stage/'docs/BINARY_PROVENANCE.md')
+    for doc in ('RELINK.md','PUBLICATION_AUDIT.md','VERIFICATION.md','CA_ROOTS.md'):
+        shutil.copyfile(root/'docs'/doc,stage/'docs'/doc)
     (stage/'.nojekyll').touch()
     if target.exists():
         shutil.rmtree(target)

@@ -1,6 +1,6 @@
 # RC1 binary provenance and rebuild
 
-**Release candidate:** v1.0.0-rc.1. No changes to firmware source, bootloader or packaged binaries during this documentation pass. This is a private review record; it is not a completed redistribution opinion.
+**Release candidate:** v1.0.0-rc.1. The public candidate has been recompiled with dashboard data-provider and library attribution; no display or hardware function changes. This record documents technical evidence rather than a legal opinion.
 
 ## Verified inputs
 
@@ -34,12 +34,10 @@ To experiment with library changes, use a separate Arduino CLI data directory an
 
 The public RC1 application/first-flash binaries have not been tested on a physical ESP32. Previous private prototype hardware tests do not validate RC1. See [verification](VERIFICATION.md).
 
-## Outstanding before public binary distribution
+## Included notices and source access
 
-1. Confirm exact corresponding source for linked Arduino core and SDK components, and full applicable component-specific licences/notices including prebuilt Wi-Fi/PHY components and bootloader. The installed archives contain inputs, not complete notice evidence. A pinned build alone is not final clearance.
-2. Verify source provenance of lookup/mapping work and retain the notices required by VIPnytt/Kortlinje or other upstream material where reused.
-3. Check exact ESP Web Tools bundled-dependency provenance against the accompanying licence files. No CDN or alternate installer host is introduced.
-4. Verify actual data-provider attribution, restrictions and use terms in distributed materials and device UI.
-5. Recheck private-to-public repository history and downloaded release assets before making them public.
+See [library relinking](RELINK.md), [third-party notices](../THIRD_PARTY_NOTICES.md), and the files in firmware-licences/. The release provides the original project source and a separate exact linked Arduino source archive (420 verified files from the installed package). The upstream full package and SDK source are identified by revision and hashes. Radio archive blobs match the exact vendor submodules. All 32 identified bootloader source paths were checked at the recorded ESP-IDF revision and carry Apache-2.0 notices. The three managed SDK components, HTTP parser, compiler runtime, and BSD/MIT/non-Apache header notices are documented.
 
-Do not publicly distribute the binaries until these issues are resolved. No further firmware feature changes or personal clock tests are requested; hardware risk remains explicitly documented.
+A full SBOM, independent legal review, changed-library rebuild, independent physical flash and direct live API verification on the clock have not been performed. The original firmware was compiled from source and is experimental. The upstream installer distribution is unmodified; version-lock evidence and notice files are included. Exact reproducibility of the vendor's JS build is not claimed. No personal clock test or further feature changes are planned for RC1.
+
+See [publication audit](PUBLICATION_AUDIT.md) for the recorded privacy and packaging evidence.

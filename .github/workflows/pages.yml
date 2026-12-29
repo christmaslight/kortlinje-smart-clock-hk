@@ -1,0 +1,33 @@
+name: Deploy verified RC1 web installer
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Download and verify released installer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v1.0.0-rc.1 --repo "$GITHUB_REPOSITORY" --pattern kortlinje-1.0.0-rc.1-web-installer.zip
+          echo '7bc4b9545d5dbff6988c1071d100d10ddcd5df3eec1e7b62e57711cecb867bf0  kortlinje-1.0.0-rc.1-web-installer.zip' | sha256sum -c -
+          unzip -q kortlinje-1.0.0-rc.1-web-installer.zip -d site
+          (cd site/firmware && sha256sum -c SHA256SUMS.txt)
+          test -f site/index.html
+          test -f site/manifest.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: deployment
