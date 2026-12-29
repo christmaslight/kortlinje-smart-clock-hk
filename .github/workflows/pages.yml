@@ -20,9 +20,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release download v1.0.0-rc.1 --repo "$GITHUB_REPOSITORY" --pattern kortlinje-1.0.0-rc.1-web-installer.zip
-          echo '7bc4b9545d5dbff6988c1071d100d10ddcd5df3eec1e7b62e57711cecb867bf0  kortlinje-1.0.0-rc.1-web-installer.zip' | sha256sum -c -
+          digest=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/v1.0.0-rc.1" --jq '.assets[] | select(.name=="kortlinje-1.0.0-rc.1-web-installer.zip") | .digest')
+          [[ "$digest" =~ ^sha256:[a-f0-9]{64}$ ]]
+          printf '%s  %s\n' "${digest#sha256:}" kortlinje-1.0.0-rc.1-web-installer.zip | sha256sum -c -
           unzip -q kortlinje-1.0.0-rc.1-web-installer.zip -d site
           (cd site/firmware && sha256sum -c SHA256SUMS.txt)
+          echo "a41fdc8665f0839290ec3614eae196000d9a5efbdff7facd8cbff9a06f5ffc6c  site/firmware/kortlinje-1.0.0-rc.1-first-flash.bin" | sha256sum -c -
           test -f site/index.html
           test -f site/manifest.json
       - uses: actions/configure-pages@v5

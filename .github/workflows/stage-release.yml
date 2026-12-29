@@ -1,0 +1,48 @@
+name: Stage verified RC1 release assets
+on:
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: write
+concurrency:
+  group: stage-rc1-assets
+  cancel-in-progress: false
+jobs:
+  stage:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: kortlinje-public-candidate
+          github-token: ${{ github.token }}
+          run-id: 52472676343
+          path: candidate
+      - name: Package pinned CI firmware and upstream sources
+        run: |
+          curl -fsSL https://github.com/espressif/arduino-esp32/releases/download/3.3.12/esp32-core-3.3.12.zip -o core.zip
+          python3 scripts/package_ci_release.py candidate core.zip release-assets
+          echo "6f4269a8a48822a6b5148ce8e8d18e3f82387b1116846ebba98396daeb0fb16f  release-assets/arduino-esp32-3.3.12-linked-source.zip" | sha256sum -c -
+      - name: Attach verified files to the existing private draft only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="https://api.github.com/repos/$GITHUB_REPOSITORY/releases/502569020"
+          upload="https://uploads.github.com/repos/$GITHUB_REPOSITORY/releases/502569020/assets"
+          release=$(gh api "$api")
+          jq -e '.draft == true and .name == "KORTLINJE Smart Clock HK v1.0.0-rc.1"' <<< "$release"
+          for file in release-assets/*; do
+            name=$(basename "$file")
+            sum=$(sha256sum "$file" | cut -d' ' -f1)
+            existing=$(jq -r --arg name "$name" '.assets[] | select(.name==$name) | .digest' <<< "$release")
+            if [[ -n "$existing" ]]; then
+              [[ "$existing" == "sha256:$sum" ]]
+              continue
+            fi
+            curl --fail-with-body --silent --show-error --request POST \
+              -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/octet-stream" \
+              -H "Accept: application/vnd.github+json" --data-binary @"$file" \
+              "$upload?name=$name" | jq -e --arg digest "sha256:$sum" '.digest==$digest'
+          done
+          gh api "$api" --jq '.assets[] | [.name,.size,.digest] | @tsv'

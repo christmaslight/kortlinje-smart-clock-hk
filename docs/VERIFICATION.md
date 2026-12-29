@@ -11,6 +11,10 @@
 - Source and compiled binaries underwent a targeted private-marker scan: no known personal stop/route identifiers, specific household weather location, legacy AP password, private OTA header reference, personal file paths or device MAC. The deliberately public creator credit is present. No private firmware or device dump was used for binary generation. This is a targeted scan, not proof against all possible identifying metadata.
 - Animation header, synchronized transport functions and normal refresh gate are identical to the working private edition. The public candidate deliberately compacts diagnostic UI and removes access to research-only raw mapper/static bus actions and the per-row ETA trace; normal physical patterns, previews and live endpoint counters are retained.
 
+## GitHub Actions release artifact
+
+The public release uses the independently successful GitHub Actions run 52472676343 (source commit 180d693ff8731b81fac99593185076aad3133921). It compiled the same firmware with 1,203,215 / 1,310,720 bytes (8.20% headroom); its OTA image is 1,203,360 bytes. The slightly different binary hashes reflect a separate build environment. Its exact two image hashes are checked by the release packaging script; host tests and CI TLS check passed. The local build values above document the separate local review. Neither build was flashed.
+
 **Still pending:** physical first-flash and provisioning on independent hardware, real browser login/OTA/invalid-request tests, direct live provider TLS (the execution network intercepts TLS), bus/weather API responses, current/power/thermal and display regression, exact PCB solder-pad verification, independent review of the documented upstream provenance and redistributed dependency notices. Outbound TLS fails closed if a trust root is missing. Local dashboard uses HTTP on trusted networks only. Do not call this a stable release until the acceptance checklist passes. No physical clock was flashed for this release.
 
 ## Hardware feature limitations
