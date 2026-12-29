@@ -10,3 +10,5 @@ The MIT licence applies only to original contributions owned by San Ngan Photogr
 - IKEA and KORTLINJE identify compatible hardware only. No claim of ownership or affiliation.
 
 The creator name is intentionally public. Do not include personal contact details, original device configuration, private commit history or raw hardware logs in this project.
+
+The [binary provenance and rebuild record](docs/BINARY_PROVENANCE.md) contains exact package hashes, SDK version manifest, standard licence texts and the remaining redistribution questions. These are review materials, not a completed legal clearance.

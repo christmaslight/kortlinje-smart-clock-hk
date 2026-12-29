@@ -1,0 +1,14 @@
+{
+  "name": "KORTLINJE Smart Clock (HK)",
+  "version": "1.0.0-rc.1",
+  "new_install_prompt_erase": false,
+  "new_install_improv_wait_time": 0,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {"path": "firmware/kortlinje-1.0.0-rc.1-first-flash.bin", "offset": 0}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+name: Build public firmware candidate
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - firmware/**
+      - tests/**
+      - scripts/**
+      - web/**
+      - .github/workflows/build.yml
+permissions:
+  contents: read
+jobs:
+  firmware:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/setup-arduino-cli@v2
+        with:
+          version: '1.6.1'
+      - name: Install pinned ESP32 core
+        run: |
+          arduino-cli config init
+          arduino-cli config add board_manager.additional_urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+          arduino-cli core update-index
+          arduino-cli core install esp32:esp32@3.3.12
+      - name: Verify source and build candidate
+        run: bash scripts/build_firmware.sh
+      - name: Package and test browser installer
+        run: |
+          python3 scripts/package_web_installer.py
+          node tests/test_web_logic.cjs
+      - name: Verify live API TLS against public roots
+        run: python3 scripts/check_api_tls.py
+      - name: Upload candidate artifacts for manual review
+        uses: actions/upload-artifact@v4
+        with:
+          name: kortlinje-public-candidate
+          path: |
+            dist/
+            web-dist/
+            build-output/HOST_TEST_RESULTS.txt
+          if-no-files-found: error
